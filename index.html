@@ -198,11 +198,13 @@ footer{background:var(--negro);color:rgba(255,255,255,.55);padding:5rem 3rem 2.5
 .footer-bottom{max-width:960px;margin:0 auto;padding-top:2rem;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;font-size:.75rem;}
 
 .nav-btn-desktop{display:inline-block;}
+.nav-btn-mobile{display:none;}
 /* RESPONSIVE */
 @media(max-width:900px){
   nav{padding:1rem 1.5rem;}
   .nav-links,.nav-btn-desktop{display:none;}
   .hamburger{display:flex;}
+  .nav-btn-mobile{display:inline-block;margin-left:auto;margin-right:.7rem;padding:.5rem 1rem;font-size:.72rem;letter-spacing:.02em;}
   .sec-inner,.sec-inner-wide{padding:3rem 1.5rem;}
   .carta-imgs{grid-template-columns:1fr;}
   .fotos-grid{grid-template-columns:1fr 1fr;}
@@ -247,6 +249,7 @@ footer{background:var(--negro);color:rgba(255,255,255,.55);padding:5rem 3rem 2.5
     <li><a href="#quienes">Quiénes somos</a></li>
   </ul>
   <a href="#talleres" class="nav-btn nav-btn-desktop">Apúntate a nuestros talleres</a>
+  <a href="#talleres" class="nav-btn nav-btn-mobile">Apúntate a nuestros talleres</a>
   <label class="hamburger" for="nav-toggle" role="button" aria-label="Menú" tabindex="0"><span></span><span></span><span></span></label>
 </nav>
 
